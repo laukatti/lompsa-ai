@@ -1,5 +1,5 @@
 ---
-title: "Terms of Service"
+title: "Terms & Conditions"
 # weight: 1
 # aliases: ["/first"]
 tags: []
